@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fastapi-mcp": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": ".",
+      "timeout": 30000,
+      "trust": true
+    }
+  }
+}
